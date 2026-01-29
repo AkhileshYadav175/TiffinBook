@@ -3,7 +3,7 @@ import jsPDF from "jspdf";
 import TiffinForm from "../components/TiffinForm";
 import TiffinList from "../components/TiffinList";
 import useLocalStorage from "../hooks/useLocalStorage";
-import "../styles/home.css";
+import "../styles/Home.css";
 
 function Home() {
   const [entries, setEntries] = useLocalStorage("tiffinEntries", []);
