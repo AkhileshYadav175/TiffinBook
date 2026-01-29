@@ -1,0 +1,63 @@
+.list-card {
+  background: var(--card);
+  padding: 26px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+}
+
+.list-card h2 {
+  margin-bottom: 18px;
+  color: var(--primary);
+}
+
+.date-heading {
+  margin: 24px 0 10px;
+  color: var(--primary);
+  font-size: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  font-size: 13px;
+  color: #777;
+  padding-bottom: 10px;
+}
+
+td {
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+}
+
+td:last-child {
+  display: flex;
+  gap: 8px;
+}
+
+/* 🎯 Action buttons smooth */
+td button {
+  padding: 7px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+
+td button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 14px rgba(0,0,0,0.2);
+}
+
+td button:first-child {
+  background: linear-gradient(135deg,#9c6b3f,#8b5a2b);
+}
+
+.delete-btn {
+  background: linear-gradient(135deg,#e53935,#c62828);
+}

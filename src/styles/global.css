@@ -1,0 +1,21 @@
+:root {
+  --bg: #f6efe6;
+  --card: #ffffff;
+  --primary: #8b5a2b;
+  --secondary: #9c6b3f;
+  --danger: #e53935;
+  --border: #e6dccf;
+  --text: #2b2b2b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
